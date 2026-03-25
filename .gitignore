@@ -1,0 +1,17 @@
+.wps-drive-sync/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.coverage
+htmlcov/
+config.toml
+*.local.toml
+.env

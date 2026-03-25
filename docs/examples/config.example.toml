@@ -1,0 +1,25 @@
+[auth]
+app_id = "your-app-id"
+app_key = "your-app-key"
+enable_kso_sign = true
+redirect_host = "127.0.0.1"
+redirect_port = 17935
+
+[remote]
+drive_id = ""
+doclib_name = ""
+root_path = "/team/docs/local-sync"
+
+[sync]
+auth_mode = "user"
+delete_policy = "recycle_bin"
+conflict_policy = "keep_both"
+reconcile_interval = 300
+hash_algo = "sha256"
+state_db_path = ".wps-drive-sync/state.db"
+
+[watch]
+paths = ["./test-data"]
+recursive = true
+debounce_seconds = 2.0
+log_level = "standard"
